@@ -1,2 +1,14 @@
 @import "tailwindcss";
 :root{--bg:#191a1b;--fg:#f2f0eb;--muted:#96948f;--acid:#d8ff70}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}::selection{background:var(--acid);color:#191a1b}.shell{width:min(1400px,calc(100% - 64px));margin:auto}.serif{font-family:Georgia,serif;font-weight:400;letter-spacing:-.065em}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}.hero-a{background:linear-gradient(0deg,#0009,transparent 70%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=85") center/cover}.hero-b{background:linear-gradient(0deg,#000b,transparent 75%),url("https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=85") center/cover}.no-scrollbar{scrollbar-width:none}.no-scrollbar::-webkit-scrollbar{display:none}.product img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}.product:hover img{transform:scale(1.05)}@media(max-width:700px){.shell{width:calc(100% - 32px)}.hero-grid{grid-template-columns:1fr!important}.hero-a{min-height:500px!important}.hero-b{min-height:260px!important}}
+
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f1eb;--fg:#20211f;--muted:#77766f;--line:rgba(0,0,0,.13);--panel:#fff}
+:root[data-theme="light"] body{background:var(--bg);color:var(--fg)}
+:root[data-theme="light"] .storefront{background:var(--bg);color:var(--fg)}
+:root[data-theme="light"] .storefront header,:root[data-theme="light"] .storefront footer,:root[data-theme="light"] .storefront section:not(.hero-grid){border-color:var(--line)}
+:root[data-theme="light"] .storefront .text-white\/60,:root[data-theme="light"] .storefront .text-white\/55,:root[data-theme="light"] .storefront .text-white\/50,:root[data-theme="light"] .storefront .text-white\/45,:root[data-theme="light"] .storefront .text-white\/40,:root[data-theme="light"] .storefront .text-white\/75,:root[data-theme="light"] .storefront .text-white\/70{color:#666!important}
+:root[data-theme="light"] .storefront input,:root[data-theme="light"] .storefront select{color:var(--fg)}
+:root[data-theme="light"] .storefront input::placeholder{color:#777}
+:root[data-theme="light"] .storefront header .absolute{background:#fff;color:#222}
+:root[data-theme="light"] .storefront .product [class*="bg-[#191a1b]"]{background:#252525;color:#fff}
+html[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}
+html[dir="rtl"] .serif{letter-spacing:0}
