@@ -30,6 +30,10 @@ NovaCart uses PostgreSQL with Prisma ORM. The initial schema includes:
 
 Each store owns its catalog, categories, carts and orders. Store slugs are globally unique, while product slugs and SKUs are unique within a store.
 
+### SQL migration
+
+The initial PostgreSQL DDL is committed at `prisma/migrations/20261227150000_init/migration.sql`. Prisma tracks applied migrations in `_prisma_migrations`; use the migration commands below rather than manually re-running the SQL against an already-migrated database.
+
 ### Database commands
 
 - `npm run db:generate`: generate Prisma Client
