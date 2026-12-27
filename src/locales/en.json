@@ -1,27 +1,90 @@
 {
   "announcement": "Free shipping on orders over $150 · Worldwide delivery",
-  "new": "New in",
-  "objects": "Objects",
-  "edit": "The edit",
-  "journal": "Journal",
-  "heroTitle": "Objects with intention.",
-  "heroText": "Useful things, beautifully made, chosen to stay with you.",
-  "explore": "Explore collection",
-  "valuesTitle": "Less, but considered.",
-  "collectionTitle": "Find your everyday.",
-  "all": "All",
-  "technology": "Technology",
-  "style": "Style",
-  "living": "Living",
-  "audio": "Audio",
-  "add": "Add to bag",
-  "empty": "No matching objects.",
-  "noteTitle": "Good things stay with us.",
-  "noteText": "A little less noise, a little more meaning.",
-  "footer": "Independent by nature.",
-  "search": "Search objects...",
-  "bagEmpty": "Your bag is empty",
-  "saved": "Saved objects",
   "language": "Language",
-  "noteEyebrow": "A note from Nova"
+  "navigation": "Main navigation",
+  "menu": "Open menu",
+  "toggleTheme": "Toggle color theme",
+  "search": "Search",
+  "saved": "Saved items",
+  "bag": "Shopping bag",
+  "searchPlaceholder": "Search objects...",
+  "explore": "Explore collection",
+  "add": "Add to bag",
+  "empty": "No matching objects found.",
+  "bagEmpty": "Your bag is empty",
+  "savedCount": "{{count}} saved objects",
+  "bagCount": "{{count}} items in your bag",
+  "addedToBag": "{{name}} added to your bag",
+  "toggleSaved": "Save or remove {{name}}",
+  "nav": {
+    "new": "New in",
+    "objects": "Objects",
+    "edit": "The edit",
+    "journal": "Journal"
+  },
+  "hero": {
+    "eyebrow": "A considered collection",
+    "title": "Objects with intention.",
+    "description": "Useful things, beautifully made, chosen to stay with you.",
+    "sideEyebrow": "Object study / 004",
+    "sideLabel": "The new perspective",
+    "sideTitle": "Form follows feeling.",
+    "sideLink": "Discover the edit"
+  },
+  "values": {
+    "eyebrow": "Our point of view",
+    "title": "Less, but considered.",
+    "design": "Useful by design",
+    "lasting": "Made to last",
+    "care": "Chosen with care"
+  },
+  "collection": {
+    "eyebrow": "The current selection / {{count}} pieces",
+    "title": "Find your everyday."
+  },
+  "categories": {
+    "all": "All",
+    "technology": "Technology",
+    "style": "Style",
+    "living": "Living",
+    "audio": "Audio"
+  },
+  "tags": {
+    "bestseller": "Bestseller",
+    "new": "New",
+    "limited": "Limited"
+  },
+  "products": {
+    "1": {
+      "name": "Studio wireless / 02"
+    },
+    "2": {
+      "name": "Form watch / graphite"
+    },
+    "3": {
+      "name": "Everyday carry / 01"
+    },
+    "4": {
+      "name": "Sculptural table light"
+    },
+    "5": {
+      "name": "Object speaker / mono"
+    },
+    "6": {
+      "name": "Essential camera / X"
+    },
+    "7": {
+      "name": "Daily form / overshirt"
+    },
+    "8": {
+      "name": "Quiet hours / incense"
+    }
+  },
+  "note": {
+    "eyebrow": "A note from Nova",
+    "title": "Good things stay with us.",
+    "description": "A little less noise, a little more meaning."
+  },
+  "footer": "Independent by nature.",
+  "footerLinks": "Shipping · Returns · Contact"
 }
