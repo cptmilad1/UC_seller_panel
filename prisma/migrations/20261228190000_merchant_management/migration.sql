@@ -74,3 +74,6 @@ ALTER TABLE "expenses" ADD CONSTRAINT "expenses_storeId_fkey"
   FOREIGN KEY ("storeId") REFERENCES "stores"("id") ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE "expenses" ADD CONSTRAINT "expenses_createdById_fkey"
   FOREIGN KEY ("createdById") REFERENCES "users"("id") ON DELETE SET NULL ON UPDATE CASCADE;
+
+-- Preserve the product cost at the time each order line is created.
+ALTER TABLE "order_items" ADD COLUMN "unitCost" DECIMAL(12,2) NOT NULL DEFAULT 0;
