@@ -367,6 +367,7 @@ model OrderItem {
   productName   String
   sku           String?
   unitPrice     Decimal  @db.Decimal(12, 2)
+  unitCost      Decimal  @default(0) @db.Decimal(12, 2)
   quantity      Int
   lineTotal     Decimal  @db.Decimal(12, 2)
 
